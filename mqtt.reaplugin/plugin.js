@@ -13103,7 +13103,7 @@ In order to be iterable, non-array objects must have a [Symbol.iterator]() metho
               id: "mqtt-header-btn",
               kind: "header-button",
               label: config.buttonLabel || "\u{1F518}",
-              text: "Home Assistant Trigger",
+              text: "",
               action: {
                 type: "open",
                 presentation: "overlay",

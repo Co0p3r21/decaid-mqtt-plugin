@@ -423,7 +423,7 @@ export function createPlugin(host) {
             id: "mqtt-header-btn",
             kind: "header-button",
             label: config.buttonLabel || "🔘",
-            text: "Home Assistant Trigger",
+            text: "",
             action: {
               type: "open",
               presentation: "overlay",
